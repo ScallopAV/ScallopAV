@@ -1,0 +1,7 @@
+# Development build, made by tools/build.sh
+build/
+# Release files (DMG and checksum), attached to GitHub releases instead
+releases/
+# macOS metadata files
+.DS_Store
+._*
