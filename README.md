@@ -1,6 +1,42 @@
+<div align="center">
+
 # ScallopAV
 
+### Free antivirus scanning for your Mac, made simple
+
 A simple, free, open-source graphical user interface for ClamAV, built with AppleScript.
+
+**[⬇️ Download ScallopAV.dmg](https://github.com/ScallopAV/ScallopAV/releases/download/v0.9.0/ScallopAV.dmg)** · [Release notes](https://github.com/ScallopAV/ScallopAV/releases/tag/v0.9.0)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🔍 Scan with one click
+
+Scan your whole Mac, a folder or a single file. Watch the progress live,<br>
+update virus definitions with FreshClam, and quarantine or delete threats.<br>
+No Terminal commands needed to scan.
+
+<img src="screenshots/app.png" width="640" alt="The ScallopAV main window, ready to scan">
+
+## 📦 Install with a drag
+
+Open the disk image and drag ScallopAV to Applications.<br>
+If ClamAV is missing, ScallopAV offers to install it for you.
+
+<img src="screenshots/install.png" width="640" alt="The ScallopAV installer window: drag ScallopAV to Applications">
+
+</div>
+
+---
+
+## Requirements
+- Intel Macs: macOS Ventura 13 or later (tested on Ventura)
+- Apple silicon Macs: macOS Tahoe 26.6 or later
+- ClamAV, which ScallopAV offers to install if it is missing
 
 ## Features
 - Scan My Mac, Scan Folder and Scan File, with live scan details
